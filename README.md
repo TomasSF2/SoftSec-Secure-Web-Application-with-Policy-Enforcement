@@ -1,5 +1,6 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/DQBVT-sO)
 # 2nd Project — Taint Analyser
+
+Final Grade: 19
 
 Build an explicit-flow taint analyser for the Lab-8 toy language, then
 evaluate it on a suite of test programs.
